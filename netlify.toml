@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "/vocational"
+  to = "https://wp.nemaai.com/vocational"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/vocational/*"
+  to = "https://wp.nemaai.com/vocational/:splat"
+  status = 301
+  force = true

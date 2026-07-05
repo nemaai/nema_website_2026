@@ -1,0 +1,11 @@
+#DEVELOPMENT
+# VITE_URL=https://nema.live:8080/
+VITE_RAZORPAY=rzp_test_oVToUGylDtXFL5
+
+VITE_HOSPITAL_URL=https://hospital.nemaai.com:8080/  
+
+# CLIENT
+# VITE_URL=https://user.nemaai.com:8080/  
+# VITE_RAZORPAY=rzp_live_kl8bAgTkZQ8GMD
+
+# VITE_URL=https://api.nemaai.com:8080/  
